@@ -1,0 +1,56 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "name": "Admin User",
+      "email": "admin@company.com",
+      "role": "admin",
+      "createdAt": "2024-12-01"
+    },
+    {
+      "id": "2",
+      "name": "Regular User",
+      "email": "user@company.com",
+      "role": "user",
+      "createdAt": "2024-12-02"
+    }
+  ],
+  "products": [
+    {
+      "id": "1",
+      "name": "iPhone 15",
+      "description": "Latest Apple phone",
+      "price": 999,
+      "category": "Electronics",
+      "stock": 10,
+      "createdAt": "2024-12-01"
+    },
+    {
+      "id": "2",
+      "name": "Samsung Galaxy S23",
+      "description": "Flagship Samsung phone",
+      "price": 899,
+      "category": "Electronics",
+      "stock": 15,
+      "createdAt": "2024-12-03"
+    },
+    {
+      "id": "3",
+      "name": "Sony Headphones",
+      "description": "Noise-cancelling over-ear headphones",
+      "price": 199,
+      "category": "Accessories",
+      "stock": 25,
+      "createdAt": "2024-12-05"
+    },
+    {
+      "id": "4",
+      "name": "MacBook Pro 14",
+      "description": "Apple M2 Pro laptop",
+      "price": 2499,
+      "category": "Electronics",
+      "stock": 5,
+      "createdAt": "2024-12-08"
+    }
+  ]
+}
