@@ -1,16 +1,78 @@
-# React + Vite
+🚀 Admin & User Dashboard – React + Vite + Redux Toolkit + RTK Query
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern dashboard application built using:
 
-Currently, two official plugins are available:
+⚡ Vite + React
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+🟦 Redux Toolkit + RTK Query
 
-## React Compiler
+🎨 Tailwind CSS
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+🔐 Authentication (Admin / User)
 
-## Expanding the ESLint configuration
+📦 Products & Users CRUD
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+🌗 Modern UI with Cards, Tables, Modals
+
+📊 Charts (Charts.js/Recharts)
+
+🧭 Sidebar + Header + Responsive Layout
+
+This project includes role-based access, modern UI, pagination, filtering, and search with debouncing.
+
+📁 Project Structure
+src
+ ├── components
+ │    ├── Header.jsx
+ │    ├── Sidebar.jsx
+ │    ├── Charts
+ │    │    ├── UserChart.jsx
+ │    │    └── ProductChart.jsx
+ │    └── ...
+ ├── features
+ │    ├── auth
+ │    │    ├── authSlice.js
+ │    ├── api
+ │    │    ├── userApi.js
+ │    │    └── productApi.js
+ │    └── store.js
+ ├── pages
+ │    ├── LoginPage.jsx
+ │    ├── Dashboard.jsx
+ │    ├── UsersList.jsx
+ │    ├── EditUser.jsx
+ │    ├── CreateUser.jsx
+ │    ├── ProductsList.jsx
+ │    ├── CreateProduct.jsx
+ │    ├── EditProduct.jsx
+ │    └── Settings.jsx
+ ├── App.jsx
+ ├── main.jsx
+ └── index.css
+
+🛠️ Installation & Setup
+1️⃣ Clone the repository
+git clone https://github.com/vishalvishwakarma6688/phantasm_assignment.git
+cd your-repo
+
+2️⃣ Install dependencies
+npm install
+
+3️⃣ Start development server
+npm run dev
+
+Open another terminal in the same directory and run
+npm run mock-server
+
+🔐 Login Credentials
+Admin
+Email: admin@company.com
+Password: admin123
+
+User
+Email: user@company.com
+Password: user123
+
+
+✔ Admin has full CRUD access
+✔ User has limited access
